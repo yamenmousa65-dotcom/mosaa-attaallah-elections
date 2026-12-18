@@ -5,85 +5,33 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#123d2b">
-<title>انتخابات عائلة آل موسى عطاالله - السوافير</title>
-
+<title>انتخابات آل موسى عطاالله - السوافير</title>
 <style>
-:root{
---green:#123d2b;
---green2:#205d43;
---gold:#d7b45a;
---bg:#f2f5ef;
---white:#fff;
---text:#193b2b;
-}
+:root{--g:#123d2b;--g2:#205d43;--gold:#d7b45a;--bg:#f2f5ef}
 *{box-sizing:border-box}
-body{
-margin:0;background:var(--bg);color:var(--text);
-font-family:Tahoma,Arial,sans-serif;
-}
-header{
-background:linear-gradient(135deg,var(--green),var(--green2));
-color:white;text-align:center;padding:28px 12px;
-border-bottom:5px solid var(--gold);
-}
-.logo{
-width:120px;height:120px;border-radius:50%;
-border:4px solid var(--gold);background:white;
-object-fit:contain;
-}
-header h1{font-size:23px;margin:13px 0 7px}
+body{margin:0;background:var(--bg);color:#193b2b;font-family:Tahoma,Arial}
+header{background:linear-gradient(135deg,var(--g),var(--g2));color:white;text-align:center;padding:25px 12px;border-bottom:5px solid var(--gold)}
+.logo{width:110px;height:110px;border-radius:50%;border:4px solid var(--gold);background:white;object-fit:contain}
+h1{font-size:22px}
 header p{color:#f4dfa2}
-nav{
-display:flex;flex-wrap:wrap;justify-content:center;
-gap:8px;padding:13px;background:white;
-}
-button{
-border:0;border-radius:8px;padding:12px 15px;
-background:var(--green);color:white;
-font-weight:bold;cursor:pointer;font-size:14px;
-}
-button:hover{background:var(--green2)}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;background:white;padding:12px}
+button{border:0;border-radius:8px;padding:12px;background:var(--g);color:white;font-weight:bold;font-size:14px;cursor:pointer}
 button.gold{background:#a9802e}
-button.red{background:#a83232}
-button:disabled{opacity:.5}
-main{max-width:900px;margin:22px auto;padding:12px}
-section{
-display:none;background:white;padding:21px;
-border-radius:13px;margin-bottom:17px;
-box-shadow:0 3px 14px #0000000c;
-}
+button.red{background:#a33b35}
+main{max-width:850px;margin:20px auto;padding:12px}
+section{display:none;background:white;padding:20px;border-radius:13px;margin-bottom:18px;box-shadow:0 3px 12px #0001}
 section.active{display:block}
-h2{
-color:var(--green);border-bottom:2px solid var(--gold);
-padding-bottom:10px;font-size:21px;
-}
-h3{color:var(--green)}
-.card{
-border:1px solid #e0e7df;border-right:4px solid var(--gold);
-border-radius:9px;padding:14px;margin:11px 0;
-background:white;line-height:1.9;
-}
-.notice{
-background:#fff7df;border:1px solid #ead49b;
-border-radius:9px;padding:13px;line-height:1.9;
-}
-input,select{
-width:100%;padding:13px;margin:9px 0;
-border:1px solid #ccd5cc;border-radius:8px;
-font-family:inherit;font-size:15px;
-}
-label{display:block;margin-top:12px}
+h2{color:var(--g);border-bottom:2px solid var(--gold);padding-bottom:10px}
+.card{border:1px solid #e0e7df;border-right:4px solid var(--gold);border-radius:9px;padding:14px;margin:12px 0}
+.notice{background:#fff7df;border:1px solid #ead49b;border-radius:9px;padding:13px;line-height:1.9}
+input,select{width:100%;padding:13px;margin:8px 0;border:1px solid #ccd5cc;border-radius:8px;font-family:inherit;font-size:15px}
+label{display:block;margin:12px 0}
 .small{font-size:12px;color:#69786e;line-height:1.8}
 .hidden{display:none!important}
-footer{
-background:var(--green);color:white;text-align:center;
-padding:23px;margin-top:30px;line-height:2;
-}
-.actions{display:flex;flex-wrap:wrap;gap:8px}
-hr{border:0;border-top:1px solid #e5e9e4;margin:20px 0}
+footer{background:var(--g);color:white;text-align:center;padding:22px;line-height:2}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 </style>
 </head>
-
 <body>
 
 <header>
@@ -99,37 +47,26 @@ hr{border:0;border-top:1px solid #e5e9e4;margin:20px 0}
 <button onclick="showPage('youth')">مجلس الشباب</button>
 <button onclick="showPage('candidates')">المترشحون</button>
 <button onclick="showPage('candidate')">طلب الترشح</button>
-<button onclick="showPage('voter')">تسجيل المصوّت</button>
 <button class="gold" onclick="showPage('admin')">الإدارة</button>
 </nav>
 
 <main>
-
 <section id="home" class="active">
-<h2>مرحباً بكم في الموقع الانتخابي</h2>
-<p>الموقع الإلكتروني المخصص لتنظيم انتخابات عائلة آل موسى عطاالله في السوافير.</p>
-
+<h2>مرحباً بكم</h2>
+<p>الموقع الإلكتروني لتنظيم انتخابات عائلة آل موسى عطاالله في السوافير.</p>
 <div class="card">
 <h3>مجلس العائلة</h3>
-<p>اختيار ممثلي العائلة لخدمة أفرادها.</p>
 <button onclick="showPage('family')">عرض المناصب</button>
 </div>
-
 <div class="card">
 <h3>مجلس الشباب - عطاالله</h3>
-<p>اختيار مجلس شبابي لخدمة العائلة.</p>
 <button onclick="showPage('youth')">عرض المناصب</button>
 </div>
-
 <div class="card">
-<h3>طلبات الترشح</h3>
-<p>يمكن تقديم طلب الترشح ومتابعة إجراءات اعتماده.</p>
-<button onclick="showPage('candidate')">تقديم طلب</button>
+<h3>التسجيل للترشح</h3>
+<button onclick="showPage('candidate')">تقديم طلب ترشح</button>
 </div>
-
-<div class="notice">
-تقديم طلب الترشح لا يعني اعتماده. يخضع كل طلب للمراجعة.
-</div>
+<div class="notice">تقديم طلب الترشح لا يعني اعتماده. يخضع كل طلب لمراجعة الإدارة.</div>
 </section>
 
 <section id="family">
@@ -142,92 +79,57 @@ hr{border:0;border-top:1px solid #e5e9e4;margin:20px 0}
 <div id="youthPositions"></div>
 </section>
 
-<section id="candidates">
-<h2>المترشحون المعتمدون</h2>
-<div id="candidateList">جارٍ تحميل البيانات...</div>
-</section>
-
 <section id="candidate">
 <h2>طلب الترشح</h2>
-
-<div class="notice">
-تقديم الطلب لا يعني الاعتماد. تتم مراجعة الطلب من قبل القائم على تنظيم الانتخابات.
-</div>
-
+<div class="notice">يرجى إدخال البيانات بدقة. لا ترسل بيانات شخص آخر. لن يظهر اسمك ضمن المترشحين إلا بعد اعتماد الطلب.</div>
 <form id="candidateForm">
-<input id="candidateName" placeholder="الاسم الرباعي" required minlength="5" maxlength="100">
-
-<input id="candidateId" placeholder="رقم الهوية" required minlength="5" maxlength="30">
-
-<input id="candidateAge" type="number" min="18" max="120" placeholder="العمر" required>
-
+<label>الاسم الرباعي</label>
+<input id="candidateName" required minlength="5" maxlength="100" placeholder="الاسم الرباعي">
+<label>رقم الهوية</label>
+<input id="candidateId" required minlength="5" maxlength="30" placeholder="رقم الهوية">
+<label>العمر</label>
+<input id="candidateAge" type="number" min="18" max="120" required placeholder="العمر">
+<label>المجلس</label>
 <select id="candidateCouncil" required>
 <option value="">اختر المجلس</option>
-<option>مجلس العائلة</option>
-<option>مجلس الشباب</option>
+<option value="مجلس العائلة">مجلس العائلة</option>
+<option value="مجلس الشباب">مجلس الشباب</option>
 </select>
-
+<label>المنصب</label>
 <select id="candidatePosition" required>
-<option value="">اختر المنصب</option>
+<option value="">اختر المجلس أولاً</option>
 </select>
-
-<label>
-<input type="checkbox" id="candidatePledge" required style="width:auto">
-أتعهد بالالتزام بضوابط الانتخابات.
-</label>
-
+<label><input type="checkbox" id="candidatePledge" required style="width:auto"> أتعهد بالالتزام بضوابط الانتخابات وصحة بياناتي.</label>
 <button id="submitCandidate" type="submit">إرسال طلب الترشح</button>
 </form>
-
 <p id="candidateMessage" class="notice hidden"></p>
-
-<p class="small">
-الطلبات تحفظ في قاعدة البيانات وتتاح مراجعتها للمسؤول فقط.
-لا يعني إدخال رقم الهوية التحقق الرسمي من هوية صاحبه.
-</p>
+<p class="small">تُحفظ بيانات الطلب في قاعدة خاصة لا يطّلع عليها إلا المسؤول. لا تستخدم الموقع لإرسال بيانات هوية دون موافقة صاحبها.</p>
 </section>
 
-<section id="voter">
-<h2>تسجيل المصوّت</h2>
-<div class="notice">
-تسجيل المصوّتين غير مفعّل حالياً، حتى يتم إعداد التحقق الموثوق من الهوية والأهلية.
-</div>
+<section id="candidates">
+<h2>المترشحون المعتمدون</h2>
+<div id="candidateList">جارٍ التحميل...</div>
 </section>
 
 <section id="admin">
 <h2>لوحة الإدارة</h2>
-
 <div id="adminLogin">
-<p>تسجيل دخول القائم على تنظيم الانتخابات.</p>
+<p>دخول القائم على تنظيم الانتخابات</p>
 <form id="loginForm">
-<input id="adminEmail" type="email" placeholder="البريد الإلكتروني للمسؤول" required>
+<input id="adminEmail" type="email" placeholder="البريد الإلكتروني" required>
 <input id="adminPassword" type="password" placeholder="كلمة المرور" required>
 <button type="submit">تسجيل الدخول</button>
 </form>
 <p id="loginMessage"></p>
 </div>
-
 <div id="adminPanel" class="hidden">
-<div class="notice">تم تسجيل الدخول بحساب المسؤول.</div>
-
-<p><strong>القائم على تنظيم الانتخابات:</strong></p>
-<p>يامن سامر عوض عطاالله موسى</p>
-
-<hr>
+<div class="notice">القائم على تنظيم الانتخابات: يامن سامر عوض عطاالله موسى</div>
 <h3>طلبات الترشح</h3>
 <div id="adminApplications">جارٍ التحميل...</div>
-
-<hr>
-<h3>تسجيلات المصوّتين</h3>
-<div id="adminVoters">تسجيل المصوّتين غير مفعّل.</div>
-
-<div class="actions">
-<button onclick="loadAdminData()">تحديث البيانات</button>
+<button onclick="loadAdminData()">تحديث الطلبات</button>
 <button class="gold" onclick="logoutAdmin()">تسجيل الخروج</button>
 </div>
-</div>
 </section>
-
 </main>
 
 <footer>
@@ -237,403 +139,214 @@ hr{border:0;border-top:1px solid #e5e9e4;margin:20px 0}
 </footer>
 
 <script type="module">
-
 import {initializeApp}
 from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 
 import {
-getAuth,
-signInWithEmailAndPassword,
-signInAnonymously,
-onAuthStateChanged,
-signOut
+ getAuth,signInWithEmailAndPassword,
+ signInAnonymously,onAuthStateChanged,signOut
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 
 import {
-getDatabase,
-ref,
-get,
-set,
-update
+ getDatabase,ref,get,set,update
 } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js";
 
 const firebaseConfig={
-apiKey:"AIzaSyDg7WDfGD8sU4yCMfxGG5us5jbLaph663E",
-authDomain:"sawafir-2026.firebaseapp.com",
-databaseURL:"https://sawafir-2026-default-rtdb.firebaseio.com",
-projectId:"sawafir-2026",
-storageBucket:"sawafir-2026.firebasestorage.app",
-messagingSenderId:"838549255015",
-appId:"1:838549255015:web:39537f860f36ab96cef5c2"
+ apiKey:"AIzaSyDg7WDfGD8sU4yCMfxGG5us5jbLaph663E",
+ authDomain:"sawafir-2026.firebaseapp.com",
+ databaseURL:"https://sawafir-2026-default-rtdb.firebaseio.com",
+ projectId:"sawafir-2026",
+ storageBucket:"sawafir-2026.firebasestorage.app",
+ messagingSenderId:"838549255015",
+ appId:"1:838549255015:web:39537f860f36ab96cef5c2"
 };
 
 const ADMIN_UID="gj6GD2ZO8DNsUeKNXEoWqAkAV0y1";
-
 const app=initializeApp(firebaseConfig);
 const auth=getAuth(app);
 const db=getDatabase(app);
 
-// مصادقة مستقلة للمتقدمين حتى لا تتأثر جلسة المسؤول
-const applicantApp=initializeApp(firebaseConfig,"applicantApp");
-const applicantAuth=getAuth(applicantApp);
-
 const familyPositions=[
-"رئيس المجلس",
-"نائب الرئيس",
-"أمين السر",
-"رئيس لجنة الإصلاح",
-"رئيس اللجنة الاجتماعية",
-"أمين الصندوق",
-"مسؤول اللجنة الاجتماعية"
+"رئيس المجلس","نائب الرئيس","أمين السر",
+"رئيس لجنة الإصلاح","رئيس اللجنة الاجتماعية",
+"أمين الصندوق","مسؤول اللجنة الاجتماعية"
 ];
 
 const youthPositions=[
-"رئيس المجلس",
-"نائب الرئيس",
-"أمين السر",
-"رئيس اللجنة الإعلامية",
-"رئيس اللجنة الاجتماعية",
-"رئيس لجنة الصلح",
-"رئيس اللجنة الرياضية"
+"رئيس المجلس","نائب الرئيس","أمين السر",
+"رئيس اللجنة الإعلامية","رئيس اللجنة الاجتماعية",
+"رئيس لجنة الصلح","رئيس اللجنة الرياضية"
 ];
 
+const $=id=>document.getElementById(id);
+
 function escapeHTML(value){
-return String(value??"").replace(/[&<>"']/g,c=>({
-"&":"&amp;",
-"<":"&lt;",
-">":"&gt;",
-'"':"&quot;",
-"'":"&#39;"
-}[c]));
+ return String(value??"").replace(/[&<>"']/g,c=>({
+ "&":"&amp;","<":"&lt;",">":"&gt;",
+ '"':"&quot;","'":"&#39;"
+ }[c]));
 }
 
-window.showPage=function(id){
-document.querySelectorAll("main section").forEach(s=>{
-s.classList.remove("active");
-});
-document.getElementById(id).classList.add("active");
-
-if(id==="candidates")loadCandidates();
-if(id==="admin")updateAdminView(auth.currentUser);
+window.showPage=id=>{
+ document.querySelectorAll("main section").forEach(s=>s.classList.remove("active"));
+ $(id).classList.add("active");
+ if(id==="candidates")loadCandidates();
+ if(id==="admin")updateAdminView(auth.currentUser);
 };
 
-function renderPositions(id,positions){
-document.getElementById(id).innerHTML=positions.map(p=>
-`<div class="card">${escapeHTML(p)}</div>`
-).join("");
+function renderPositions(id,list){
+ $(id).innerHTML=list.map(p=>`<div class="card">${escapeHTML(p)}</div>`).join("");
 }
-
 renderPositions("familyPositions",familyPositions);
 renderPositions("youthPositions",youthPositions);
 
-document.getElementById("candidateCouncil")
-.addEventListener("change",()=>{
-const council=document.getElementById("candidateCouncil").value;
-
-const positions=council==="مجلس العائلة"
-?familyPositions:
-council==="مجلس الشباب"
-?youthPositions:[];
-
-document.getElementById("candidatePosition").innerHTML=
-'<option value="">اختر المنصب</option>'+
-positions.map(p=>
-`<option value="${escapeHTML(p)}">${escapeHTML(p)}</option>`
-).join("");
+$("candidateCouncil").addEventListener("change",()=>{
+ const council=$("candidateCouncil").value;
+ const positions=council==="مجلس العائلة"?familyPositions:
+ council==="مجلس الشباب"?youthPositions:[];
+ $("candidatePosition").innerHTML=
+ '<option value="">اختر المنصب</option>'+
+ positions.map(p=>`<option value="${escapeHTML(p)}">${escapeHTML(p)}</option>`).join("");
 });
 
-// إرسال طلب الترشح
-document.getElementById("candidateForm")
-.addEventListener("submit",async e=>{
+$("candidateForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ const button=$("submitCandidate");
+ const message=$("candidateMessage");
+ button.disabled=true;
+ message.classList.remove("hidden");
+ message.textContent="جارٍ إرسال طلبك...";
+ try{
+  let user=auth.currentUser;
+  if(!user) {
+   const result=await signInAnonymously(auth);
+   user=result.user;
+  }
+  if(user.uid===ADMIN_UID)throw new Error("استخدم نافذة خاصة أو حساباً آخر لتقديم الطلب التجريبي.");
 
-e.preventDefault();
+  const application={
+   uid:user.uid,
+   name:$("candidateName").value.trim(),
+   nationalId:$("candidateId").value.trim(),
+   age:Number($("candidateAge").value),
+   council:$("candidateCouncil").value,
+   position:$("candidatePosition").value,
+   pledge:$("candidatePledge").checked,
+   status:"pending",
+   createdAt:Date.now()
+  };
 
-const button=document.getElementById("submitCandidate");
-const message=document.getElementById("candidateMessage");
+  if(application.age<18)throw new Error("يشترط أن يكون العمر 18 عاماً على الأقل.");
+  if(!application.pledge)throw new Error("يجب الموافقة على التعهد.");
 
-const name=document.getElementById("candidateName").value.trim();
-const nationalId=document.getElementById("candidateId").value.trim();
-const age=Number(document.getElementById("candidateAge").value);
-const council=document.getElementById("candidateCouncil").value;
-const position=document.getElementById("candidatePosition").value;
-const pledge=document.getElementById("candidatePledge").checked;
-
-message.classList.remove("hidden");
-message.textContent="جارٍ إرسال الطلب...";
-
-if(age<18 || !pledge || !name || !nationalId || !council || !position){
-message.textContent="يرجى التأكد من جميع البيانات المطلوبة.";
-return;
-}
-
-button.disabled=true;
-
-try{
-
-let user=applicantAuth.currentUser;
-
-if(!user || !user.isAnonymous){
-const result=await signInAnonymously(applicantAuth);
-user=result.user;
-}
-
-const applicationRef=ref(db,"applications/"+user.uid);
-
-const oldRequest=await get(applicationRef);
-
-if(oldRequest.exists()){
-message.textContent="سبق تقديم طلب من هذا الجهاز والحساب. يرجى التواصل مع الإدارة.";
-button.disabled=false;
-return;
-}
-
-await set(applicationRef,{
-uid:user.uid,
-name:name,
-nationalId:nationalId,
-age:age,
-council:council,
-position:position,
-pledge:true,
-createdAt:Date.now(),
-status:"قيد المراجعة"
+  await set(ref(db,"applications/"+user.uid),application);
+  message.textContent="تم إرسال طلبك بنجاح. طلبك الآن قيد مراجعة الإدارة.";
+  $("candidateForm").reset();
+  $("candidatePosition").innerHTML='<option value="">اختر المجلس أولاً</option>';
+ }catch(error){
+  console.error(error);
+  message.textContent="تعذر إرسال الطلب: "+(error.message||"تحقق من اتصال الإنترنت وقواعد Firebase.");
+ }
+ button.disabled=false;
 });
 
-message.textContent="تم إرسال طلب الترشح بنجاح. طلبك الآن قيد مراجعة الإدارة.";
-
-document.getElementById("candidateForm").reset();
-document.getElementById("candidatePosition").innerHTML=
-'<option value="">اختر المنصب</option>';
-
-}catch(error){
-
-console.error(error);
-
-if(error.code==="PERMISSION_DENIED"){
-message.textContent="رفضت قاعدة البيانات الطلب. راجع قواعد Firebase وإعداد المصادقة المجهولة.";
-}else{
-message.textContent="تعذر إرسال الطلب. تحقق من الاتصال وحاول لاحقاً.";
-}
-
-}finally{
-button.disabled=false;
-}
-
-});
-
-// المترشحون المعتمدون
 async function loadCandidates(){
-
-const box=document.getElementById("candidateList");
-box.textContent="جارٍ تحميل البيانات...";
-
-try{
-
-const snap=await get(ref(db,"candidates"));
-
-if(!snap.exists()){
-box.textContent="لا توجد أسماء معتمدة حالياً.";
-return;
+ const box=$("candidateList");
+ box.textContent="جارٍ تحميل البيانات...";
+ try{
+  const snap=await get(ref(db,"candidates"));
+  if(!snap.exists()){box.textContent="لا توجد أسماء معتمدة حالياً.";return;}
+  const data=Object.values(snap.val());
+  const list=data.filter(c=>c&&c.status==="approved");
+  box.innerHTML=list.length?list.map(c=>`
+   <div class="card"><strong>${escapeHTML(c.name)}</strong><br>
+   ${escapeHTML(c.council)}<br>${escapeHTML(c.position)}</div>
+  `).join(""):"لا توجد أسماء معتمدة حالياً.";
+ }catch(e){box.textContent="تعذر تحميل المترشحين.";}
 }
 
-const list=Object.values(snap.val()).filter(c=>
-c && (c.status==="معتمد" || c.status==="approved")
-);
-
-box.innerHTML=list.length?list.map(c=>`
-<div class="card">
-<strong>${escapeHTML(c.name)}</strong><br>
-المجلس: ${escapeHTML(c.council)}<br>
-المنصب: ${escapeHTML(c.position)}
-</div>
-`).join(""):"لا توجد أسماء معتمدة حالياً.";
-
-}catch(error){
-console.error(error);
-box.textContent="تعذر تحميل المترشحين.";
-}
-}
-
-// تسجيل دخول المسؤول
-document.getElementById("loginForm")
-.addEventListener("submit",async e=>{
-
-e.preventDefault();
-
-const message=document.getElementById("loginMessage");
-message.textContent="جارٍ التحقق...";
-
-try{
-
-const email=document.getElementById("adminEmail").value.trim();
-const password=document.getElementById("adminPassword").value;
-
-const result=await signInWithEmailAndPassword(auth,email,password);
-
-if(result.user.uid!==ADMIN_UID){
-await signOut(auth);
-message.textContent="هذا الحساب ليس حساب مسؤول الانتخابات.";
-return;
-}
-
-message.textContent="تم تسجيل الدخول بنجاح.";
-
-}catch(error){
-console.error(error);
-message.textContent="تعذر تسجيل الدخول. تحقق من بيانات الحساب.";
-}
-
+$("loginForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ $("loginMessage").textContent="جارٍ التحقق...";
+ try{
+  const result=await signInWithEmailAndPassword(
+   auth,$("adminEmail").value.trim(),$("adminPassword").value
+  );
+  if(result.user.uid!==ADMIN_UID){
+   await signOut(auth);
+   $("loginMessage").textContent="هذا الحساب ليس حساب المسؤول.";
+   return;
+  }
+  $("loginMessage").textContent="تم تسجيل الدخول بنجاح.";
+ }catch(e){
+  $("loginMessage").textContent="فشل تسجيل الدخول. تحقق من البيانات.";
+ }
 });
 
-onAuthStateChanged(auth,user=>{
-updateAdminView(user);
-});
+onAuthStateChanged(auth,updateAdminView);
 
 function updateAdminView(user){
-
-const isAdmin=!!user && user.uid===ADMIN_UID;
-
-document.getElementById("adminLogin")
-.classList.toggle("hidden",isAdmin);
-
-document.getElementById("adminPanel")
-.classList.toggle("hidden",!isAdmin);
-
-if(isAdmin)loadAdminData();
+ const isAdmin=!!user&&user.uid===ADMIN_UID;
+ $("adminLogin").classList.toggle("hidden",isAdmin);
+ $("adminPanel").classList.toggle("hidden",!isAdmin);
+ if(isAdmin)loadAdminData();
 }
 
-// تحميل الطلبات
-window.loadAdminData=async function(){
-
-if(!auth.currentUser || auth.currentUser.uid!==ADMIN_UID)return;
-
-const box=document.getElementById("adminApplications");
-
-box.textContent="جارٍ تحميل الطلبات...";
-
-try{
-
-const snap=await get(ref(db,"applications"));
-
-if(!snap.exists()){
-box.textContent="لا توجد طلبات ترشح حالياً.";
-return;
-}
-
-const entries=Object.entries(snap.val());
-
-box.innerHTML=entries.map(([id,item])=>{
-
-const status=item.status||"قيد المراجعة";
-
-let buttons="";
-
-if(status==="قيد المراجعة"){
-
-buttons=`
-<div class="actions">
-<button onclick="approveCandidate('${id}')">اعتماد</button>
-<button class="red" onclick="rejectCandidate('${id}')">رفض</button>
-</div>
-`;
-
-}
-
-return `
-<div class="card">
-<strong>${escapeHTML(item.name)}</strong>
-<p>رقم الهوية: ${escapeHTML(item.nationalId)}</p>
-<p>العمر: ${escapeHTML(item.age)}</p>
-<p>المجلس: ${escapeHTML(item.council)}</p>
-<p>المنصب: ${escapeHTML(item.position)}</p>
-<p>الحالة: <strong>${escapeHTML(status)}</strong></p>
-${buttons}
-</div>
-`;
-
-}).join("");
-
-}catch(error){
-console.error(error);
-box.textContent="تعذر تحميل الطلبات. تحقق من قواعد Firebase.";
-}
-
+window.loadAdminData=async()=>{
+ if(!auth.currentUser||auth.currentUser.uid!==ADMIN_UID)return;
+ const box=$("adminApplications");
+ box.textContent="جارٍ تحميل الطلبات...";
+ try{
+  const snap=await get(ref(db,"applications"));
+  if(!snap.exists()){box.textContent="لا توجد طلبات حالياً.";return;}
+  const list=Object.entries(snap.val());
+  box.innerHTML=list.map(([id,a])=>`
+   <div class="card">
+    <strong>${escapeHTML(a.name)}</strong>
+    <p>الهوية: ${escapeHTML(a.nationalId)}</p>
+    <p>العمر: ${escapeHTML(a.age)}</p>
+    <p>المجلس: ${escapeHTML(a.council)}</p>
+    <p>المنصب: ${escapeHTML(a.position)}</p>
+    <p>الحالة: ${escapeHTML(a.status)}</p>
+    ${a.status==="pending"?`
+     <div class="actions">
+      <button onclick="approveApplication('${id}')">اعتماد</button>
+      <button class="red" onclick="rejectApplication('${id}')">رفض</button>
+     </div>`:""}
+   </div>
+  `).join("");
+ }catch(e){box.textContent="تعذر تحميل الطلبات. تحقق من القواعد.";}
 };
 
-// اعتماد المترشح
-window.approveCandidate=async function(id){
-
-if(!auth.currentUser || auth.currentUser.uid!==ADMIN_UID)return;
-
-if(!confirm("هل تريد اعتماد هذا المترشح؟"))return;
-
-try{
-
-const snap=await get(ref(db,"applications/"+id));
-
-if(!snap.exists()){
-alert("الطلب غير موجود.");
-return;
-}
-
-const item=snap.val();
-
-if(item.status!=="قيد المراجعة"){
-alert("هذا الطلب تمت مراجعته مسبقاً.");
-return;
-}
-
-await set(ref(db,"candidates/"+id),{
-name:item.name,
-council:item.council,
-position:item.position,
-status:"معتمد",
-approvedAt:Date.now()
-});
-
-await update(ref(db,"applications/"+id),{
-status:"معتمد"
-});
-
-alert("تم اعتماد المترشح بنجاح.");
-
-await loadAdminData();
-
-}catch(error){
-console.error(error);
-alert("تعذر الاعتماد. تحقق من صلاحيات Firebase.");
-}
-
+window.approveApplication=async id=>{
+ if(!auth.currentUser||auth.currentUser.uid!==ADMIN_UID)return;
+ if(!confirm("هل تريد اعتماد هذا المترشح؟"))return;
+ try{
+  const snap=await get(ref(db,"applications/"+id));
+  if(!snap.exists())throw new Error("الطلب غير موجود");
+  const a=snap.val();
+  if(a.status!=="pending")throw new Error("الطلب لم يعد قيد الانتظار");
+  await set(ref(db,"candidates/"+id),{
+   name:a.name,council:a.council,position:a.position,
+   status:"approved"
+  });
+  await update(ref(db,"applications/"+id),{status:"approved"});
+  await loadAdminData();
+ }catch(e){alert("تعذر الاعتماد: "+e.message);}
 };
 
-// رفض الطلب
-window.rejectCandidate=async function(id){
-
-if(!auth.currentUser || auth.currentUser.uid!==ADMIN_UID)return;
-
-if(!confirm("هل تريد رفض طلب الترشح؟"))return;
-
-try{
-
-await update(ref(db,"applications/"+id),{
-status:"مرفوض"
-});
-
-alert("تم تسجيل رفض الطلب.");
-await loadAdminData();
-
-}catch(error){
-console.error(error);
-alert("تعذر تحديث الطلب.");
-}
-
+window.rejectApplication=async id=>{
+ if(!auth.currentUser||auth.currentUser.uid!==ADMIN_UID)return;
+ if(!confirm("هل تريد رفض هذا الطلب؟"))return;
+ try{
+  await update(ref(db,"applications/"+id),{status:"rejected"});
+  await loadAdminData();
+ }catch(e){alert("تعذر رفض الطلب: "+e.message);}
 };
 
-window.logoutAdmin=async function(){
-await signOut(auth);
+window.logoutAdmin=async()=>{
+ await signOut(auth);
 };
-
 </script>
-
 </body>
 </html>
